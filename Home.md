@@ -30,6 +30,9 @@ $./mvnw package
 $./mvnw spring-boot:run
 ```
 
+Testing
+* http://localhost:8080/hi
+
 Solution 1 :: Copy jar file
 ```
 FROM openjdk:11-jre-slim-buster      
@@ -137,6 +140,35 @@ FROM nginx:1.23.3
 COPY --from=step01 /app/dist /usr/share/nginx/html
 COPY --from=step01 /app/nginx.conf /etc/nginx/nginx.conf
 ```
+
+### Run with docker compose
+docker-compose.yml
+```
+version: '3'
+services:
+  frontend:
+    build: 
+      context: ./web-react
+    ports:
+      - 8888:80
+  
+  backend:
+    build: 
+      context: ./back-springboot2
+```
+
+Run
+```
+$docker compose build
+$docker compose up -d
+$docker compose ps
+$docker compose logs --follow
+```
+
+Testing
+* http://localhost:8888/
+* http://localhost:8888/api
+* http://localhost:8888/api/hi
 
 
 ### Referene Websites
