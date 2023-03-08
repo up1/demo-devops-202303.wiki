@@ -99,6 +99,12 @@ nginx.conf
 ```
 
 
+### Referene Websites
+* https://www.springcloud.io/post/2022-02/docker-layer-spring-boot
+* https://blog.frankel.ch/faster-maven-builds/2/
+* https://www.somkiat.cc/note-improve-maven-in-docker/
+
+
 
 
 
