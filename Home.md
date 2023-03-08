@@ -96,6 +96,46 @@ ENTRYPOINT ["java", "-jar", "api.jar"]
 
 nginx.conf
 ```
+worker_processes 1;
+
+events {
+    worker_connections 1024;
+}
+
+http {
+    server {
+        listen 80;
+        server_name localhost;
+        root  /usr/share/nginx/html;
+        include /etc/nginx/mime.types;
+
+        location / {
+            try_files $uri /index.html;
+        }
+
+        location /api {
+            rewrite /api/(.*) /$1  break;
+            proxy_pass http://backend:8080;
+            proxy_set_header Host $host;
+            proxy_set_header X-Real-IP $remote_addr;
+        }
+    }
+}
+```
+
+Dockerfile of Frontend
+```
+FROM node:16-alpine3.16 as step01
+WORKDIR /app
+COPY package.json package.json
+RUN npm install
+COPY . .
+RUN npm run build
+
+# Multi stage build
+FROM nginx:1.23.3
+COPY --from=step01 /app/dist /usr/share/nginx/html
+COPY --from=step01 /app/nginx.conf /etc/nginx/nginx.conf
 ```
 
 
