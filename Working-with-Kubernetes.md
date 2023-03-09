@@ -1,3 +1,7 @@
-# Working with Kubernetes
-* Frontend
-* Backend
+# Working with Kubernetes + Deployment strategies
+* Rolling update
+* Recreate
+* Blue green deployment
+* Canary release
+
+
