@@ -26,8 +26,9 @@ $docker container run -d -p 5173:5173 web:dev
 
 Run
 ```
-$./mvnw package
-$./mvnw spring-boot:run
+$./mvnw test
+$./mvnw package -Dmaven.test.skip
+$java -jar target/api.jar
 ```
 
 Testing
