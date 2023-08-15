@@ -52,6 +52,9 @@ $docker compose up -d --scale chrome=5
 $docker compose ps
 ```
 
+Access to selenium grid (UI)
+* http://188.166.239.114:4444/
+
 
 ## Write test with Robot framework
 ```
