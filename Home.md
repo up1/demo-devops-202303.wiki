@@ -5,6 +5,9 @@
 ## Docker workshop
 * Frontend with ReactJS
 * Backend with Spring boot 2.x
+* Testing
+  * [API Testing with Postman](API-testing-with-Postman)
+  * [UI Testing with Selenium](UI-Testing-with-Selenium)
 
 ### Frontend with ReactJS
 ```
