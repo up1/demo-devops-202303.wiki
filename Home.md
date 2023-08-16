@@ -1,6 +1,7 @@
 # Workshop
 * Docker
 * Kubernetes
+* Helm
 
 ## Docker workshop
 * Frontend with ReactJS
