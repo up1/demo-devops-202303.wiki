@@ -55,7 +55,7 @@ COPY .mvn .mvn
 COPY mvnw .
 COPY pom.xml .
 COPY src src
-// For windows problem :: ./mvnw not found
+# For windows problem :: ./mvnw not found
 RUN apt-get update && apt-get install dos2unix -y && dos2unix mvnw && chmod +x mvnw
 
 RUN ./mvnw -B package
