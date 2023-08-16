@@ -20,6 +20,13 @@ $docker image build -t web:dev -f Dockerfile_dev .
 $docker container run -d -p 5173:5173 web:dev
 ```
 
+Run with Docker compose
+```
+$docker compose build frontend
+$docker compose up -d frontend
+$docker compose ps
+```
+
 Access to web
 * http://localhost:9999/
 
@@ -31,6 +38,13 @@ Run
 $./mvnw test
 $./mvnw package -Dmaven.test.skip
 $java -jar target/api.jar
+```
+
+Run with Docker compose
+```
+$docker compose build backend
+$docker compose up -d backend
+$docker compose ps
 ```
 
 Access to API
