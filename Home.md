@@ -20,6 +20,8 @@ $docker image build -t web:dev -f Dockerfile_dev .
 $docker container run -d -p 5173:5173 web:dev
 ```
 
+Access to web
+* http://localhost:9999/
 
 ### Backend with Spring boot 2.x
 * Create Dockerfile
@@ -31,10 +33,12 @@ $./mvnw package -Dmaven.test.skip
 $java -jar target/api.jar
 ```
 
-Testing
+Access to API
 * http://localhost:8080/hi
 
-Solution 1 :: Copy jar file
+## How to create a Docker image with Java and Spring Boot ?
+
+### Solution 1 :: Copy jar file
 ```
 FROM openjdk:11-jre-slim-buster      
 WORKDIR /app                        
@@ -43,7 +47,7 @@ EXPOSE 8080
 ENTRYPOINT ["java", "-jar", "api.jar"]
 ```
 
-Solution 2 :: Use multi-stage build
+### Solution 2 :: Use multi-stage build
 ```
 FROM openjdk:11-slim-buster as step_01
 WORKDIR /app
@@ -63,7 +67,7 @@ EXPOSE 8080
 ENTRYPOINT ["java", "-jar", "api.jar"]
 ```
 
-Solution 3 :: Improvement
+### Solution 3 :: Improvement
 ```
 FROM openjdk:11-slim-buster as step_01
 WORKDIR /app
@@ -81,7 +85,7 @@ EXPOSE 8080
 ENTRYPOINT ["java", "-jar", "api.jar"]
 ```
 
-Solution 4 :: Working with [Docker cache with mount](https://docs.docker.com/engine/reference/builder/#run---mount)
+### Solution 4 :: Working with [Docker cache with mount](https://docs.docker.com/engine/reference/builder/#run---mount)
 ```
 FROM openjdk:11-slim-buster as step_01
 WORKDIR /app
@@ -98,7 +102,11 @@ EXPOSE 8080
 ENTRYPOINT ["java", "-jar", "api.jar"]
 ```
 
-### Integrate Frontend and Backend
+### Solution 5 :: Spring Boot 3  and GraalVM support
+* [GraalVM Native Image Support](https://docs.spring.io/spring-boot/docs/current/reference/html/native-image.html)
+* [Build packs](https://buildpacks.io/)
+
+## Integrate Frontend and Backend
 * nginx :: Reverse proxy
 
 nginx.conf
