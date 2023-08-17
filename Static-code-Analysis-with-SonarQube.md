@@ -28,7 +28,7 @@ sonar.sourceEncoding=UTF-8
 sonar.junit.reportPaths=build/test-results
 ```
 
-## Docker compose
+## Docker compose with [Sonar scanner cli](https://github.com/SonarSource/sonar-scanner-cli-docker)
 ```
 version: '3'
 services:
