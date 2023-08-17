@@ -10,10 +10,12 @@
 
 ## Install minikube
 * [Instruction](https://github.com/up1/course-devops-workshop/wiki/Install-minikube)
+* [Install kubectl](https://kubernetes.io/docs/tasks/tools/)
 
 Check your minikube
 ```
 $minikube status
+
 $kubectl cluster-info
 $kubectl config view
 $kubectl get nodes
@@ -22,6 +24,11 @@ $kubectl get pods --all-namespaces
 
 ## Install Helm
 * [Instruction](https://helm.sh/docs/intro/install/)
+
+Check your Helm
+```
+$helm version
+```
 
 
 
