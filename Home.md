@@ -1,5 +1,6 @@
 # Workshop
 * Docker
+* [Docker Swarm](https://github.com/up1/course-introduction-docker/tree/master/workshop/swarm)
 * Kubernetes
 * Helm
 
