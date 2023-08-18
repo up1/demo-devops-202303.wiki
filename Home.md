@@ -1,6 +1,7 @@
 # Workshop
 * Docker
 * [Docker Swarm](https://github.com/up1/course-introduction-docker/tree/master/workshop/swarm)
+  * [Architecture](https://docs.docker.com/engine/swarm/how-swarm-mode-works/nodes/)
 * Kubernetes
 * Helm
 
