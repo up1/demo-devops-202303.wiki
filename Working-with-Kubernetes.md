@@ -30,6 +30,8 @@ Check your Helm
 $helm version
 ```
 
+[Go to workshop ....](https://github.com/up1/demo-devops-202303/tree/main/k8s)
+
 
 
 
