@@ -30,3 +30,6 @@ sudo ufw allow OpenSSH
 sudo ufw enable
 sudo ufw status
 ```
+
+### Reference Websites
+* https://www.digitalocean.com/community/tutorials/how-to-install-jenkins-on-ubuntu-22-04
