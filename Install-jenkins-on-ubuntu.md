@@ -1,6 +1,7 @@
 # Install jenkins on ubuntu
 
 
+
 ## Update Debian compatible operating systems
 ```
 curl -fsSL https://pkg.jenkins.io/debian-stable/jenkins.io-2023.key | sudo tee \
@@ -14,6 +15,7 @@ echo deb [signed-by=/usr/share/keyrings/jenkins-keyring.asc] \
 ## Install Jenkins
 ```
 sudo apt update
+apt install openjdk-17-jdk-headless
 sudo apt install jenkins
 ```
 
