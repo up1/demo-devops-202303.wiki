@@ -14,8 +14,17 @@
 
 Check your minikube
 ```
+$minikube start
 $minikube status
-
+minikube
+type: Control Plane
+host: Running
+kubelet: Running
+apiserver: Running
+kubeconfig: Configured
+```
+Check K8s Cluster
+```
 $kubectl cluster-info
 $kubectl config view
 $kubectl get nodes
