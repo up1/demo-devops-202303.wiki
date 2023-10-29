@@ -22,6 +22,8 @@ host: Running
 kubelet: Running
 apiserver: Running
 kubeconfig: Configured
+
+$minikube dashboard --url
 ```
 Check K8s Cluster
 ```
